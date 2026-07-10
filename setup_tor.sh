@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ================= НАСТРОЙКИ =================
-TARGET_IP="138.124.16.143"
+TARGET_IP="192.168.2.116"
 PORT_START=9010
 TORRC_DIR="/etc/tor"
 DATA_DIR="/var/lib/tor"
